@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-11-29 11:03:26",
-  "total_count": 362,
+  "last_updated": "2026-11-30 11:27:24",
+  "total_count": 365,
   "news": [
+    {
+      "title_zh": "3年20倍，自动驾驶卡车开始收「复利」",
+      "summary_zh": "3年20倍，自动驾驶卡车开始收「复利」；原生货运物理AI",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "驾驶",
+        "货运",
+        "自动"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/11/513789.html",
+      "pub_date": "2026-11-30 00:41:41",
+      "created_at": "2026-11-30 11:27:24"
+    },
+    {
+      "title_zh": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "summary_zh": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了；辍学并加入AI实验室",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "辍学",
+        "抓紧",
+        "实验室"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/11/513767.html",
+      "pub_date": "2026-11-29 14:27:27",
+      "created_at": "2026-11-30 11:27:24"
+    },
+    {
+      "title_zh": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜",
+      "summary_zh": "Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力；Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "category": {
+        "l1": "技术趋势",
+        "l2": "原厂"
+      },
+      "tags": [
+        "物理",
+        "主榜",
+        "开始"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/11/513753.html",
+      "pub_date": "2026-11-29 14:27:14",
+      "created_at": "2026-11-30 11:27:24"
+    },
     {
       "title_zh": "200亿美元…史上最贵AI自媒体",
       "summary_zh": "200亿美元…史上最贵AI自媒体；这可能是有史以来，ROI（投资回报率）最高的个人博客",
