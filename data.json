@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-11-30 11:27:24",
-  "total_count": 365,
+  "last_updated": "2026-12-01 18:55:36",
+  "total_count": 368,
   "news": [
+    {
+      "title_zh": "阶跃发布全新旗舰Step 5",
+      "summary_zh": "阶跃发布全新旗舰Step 5，1T以下全球第一；5块钱直出《饥饿游戏》宣传片",
+      "category": {
+        "l1": "厂商",
+        "l2": "原厂"
+      },
+      "tags": [
+        "块钱",
+        "饥饿",
+        "游戏"
+      ],
+      "importance_score": 5.8,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/514193.html",
+      "pub_date": "2026-12-01 09:39:13",
+      "created_at": "2026-12-01 18:55:36"
+    },
+    {
+      "title_zh": "6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "summary_zh": "把GPT-6.2级视觉能力塞进0.5B模型；梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "category": {
+        "l1": "技术趋势",
+        "l2": "开源"
+      },
+      "tags": [
+        "重绘",
+        "模型",
+        "百度"
+      ],
+      "importance_score": 5.8,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "pub_date": "2026-12-01 09:25:58",
+      "created_at": "2026-12-01 18:55:36"
+    },
+    {
+      "title_zh": "GitHub万星开发者批量入驻",
+      "summary_zh": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者；12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "category": {
+        "l1": "厂商",
+        "l2": "开源"
+      },
+      "tags": [
+        "开发者",
+        "哔哩",
+        "推出"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "pub_date": "2026-12-01 05:02:59",
+      "created_at": "2026-12-01 18:55:36"
+    },
     {
       "title_zh": "3年20倍，自动驾驶卡车开始收「复利」",
       "summary_zh": "3年20倍，自动驾驶卡车开始收「复利」；原生货运物理AI",
