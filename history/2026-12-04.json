@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-04 05:41:43",
-  "total_count": 3,
+  "last_updated": "2026-12-04 19:03:56",
+  "total_count": 6,
   "news": [
+    {
+      "title_zh": "奥特曼马斯克握手言和！Grok Build重获全系GPT",
+      "summary_zh": "Grok Build重获全系GPT-6；Grok Build重获全系GPT-6",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "重获",
+        "全系",
+        "奥特曼"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/515018.html",
+      "pub_date": "2026-12-04 06:37:47",
+      "created_at": "2026-12-04 19:03:56"
+    },
+    {
+      "title_zh": "豆包工作AI同事来了！进通讯录、走审批",
+      "summary_zh": "进通讯录、走审批，团队共用的领先形态长这样；全组共用一个AI同事，超丝滑",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "共用",
+        "同事",
+        "团队"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/514978.html",
+      "pub_date": "2026-12-04 06:30:35",
+      "created_at": "2026-12-04 19:03:56"
+    },
+    {
+      "title_zh": "SuperLink 2026|千位一线投资人齐聚北京",
+      "summary_zh": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇；12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "北京",
+        "链接",
+        "生态"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/514970.html",
+      "pub_date": "2026-12-04 06:29:50",
+      "created_at": "2026-12-04 19:03:56"
+    },
     {
       "title_zh": "对标200亿美元独角兽Mercor",
       "summary_zh": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”；AI数据行业的游戏规则变了",
