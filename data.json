@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-07 11:30:33",
-  "total_count": 382,
+  "last_updated": "2026-12-08 15:43:35",
+  "total_count": 385,
   "news": [
+    {
+      "title_zh": "6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "summary_zh": "GPT-6.3和Sonnet 5.6双双偷跑；基模狂卷停不下来了",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "狂卷",
+        "基模",
+        "偷跑"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "pub_date": "2026-12-08 05:59:40",
+      "created_at": "2026-12-08 15:43:35"
+    },
+    {
+      "title_zh": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "summary_zh": "当算力狂奔，谁来调度数据中心的”算电热冷”；光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "category": {
+        "l1": "技术趋势",
+        "l2": "原厂"
+      },
+      "tags": [
+        "狂奔",
+        "数据中心",
+        "调度"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/515936.html",
+      "pub_date": "2026-12-08 02:58:28",
+      "created_at": "2026-12-08 15:43:35"
+    },
+    {
+      "title_zh": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA",
+      "summary_zh": "阿里视频合体首作给我看爽了；HappyWan实测准SOTA，LibTV联合首发",
+      "category": {
+        "l1": "厂商",
+        "l2": "原厂"
+      },
+      "tags": [
+        "看爽",
+        "首作",
+        "合体"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/515917.html",
+      "pub_date": "2026-12-08 02:51:50",
+      "created_at": "2026-12-08 15:43:35"
+    },
     {
       "title_zh": "MSRA全新开源Agent框架",
       "summary_zh": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness；Agent框架也有苦涩的教训",
