@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-11 19:34:56",
-  "total_count": 394,
+  "last_updated": "2026-12-12 19:52:05",
+  "total_count": 397,
   "news": [
+    {
+      "title_zh": "谷歌新版AlphaFold模型发布",
+      "summary_zh": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的；两款语音模型，一并放送",
+      "category": {
+        "l1": "技术趋势",
+        "l2": "原厂"
+      },
+      "tags": [
+        "模型",
+        "语音",
+        "放送"
+      ],
+      "importance_score": 5.8,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "pub_date": "2026-12-11 14:12:47",
+      "created_at": "2026-12-12 19:52:05"
+    },
+    {
+      "title_zh": "国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "summary_zh": "刚刚，国产AI视频模型实现24小时直播；SenseNova Realita",
+      "category": {
+        "l1": "技术趋势",
+        "l2": "原厂"
+      },
+      "tags": [
+        "模型",
+        "实现",
+        "离线"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "pub_date": "2026-12-11 13:53:48",
+      "created_at": "2026-12-12 19:52:05"
+    },
+    {
+      "title_zh": "MiniMax还有高手！内部模型MIM",
+      "summary_zh": "MiniMax还有高手；内部模型MIM，今起向科研机构分级开放",
+      "category": {
+        "l1": "技术趋势",
+        "l2": "开源"
+      },
+      "tags": [
+        "部分",
+        "超出",
+        "能力"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "pub_date": "2026-12-11 10:59:39",
+      "created_at": "2026-12-12 19:52:05"
+    },
     {
       "title_zh": "21位AI一线大牛在北京分享的年度认知",
       "summary_zh": "21位AI一线大牛在北京分享的年度认知，已被300万人围观；激辩Agent时代",
