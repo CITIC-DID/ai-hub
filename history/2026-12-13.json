@@ -1,0 +1,63 @@
+{
+  "last_updated": "2026-12-13 17:40:37",
+  "total_count": 3,
+  "news": [
+    {
+      "title_zh": "Qwen-SVG离大谱，连声音都能Coding了",
+      "summary_zh": "Qwen-SVG离大谱，连声音都能Coding了；纯代码Coding出有声视频",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "大谱",
+        "视频",
+        "声音"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "pub_date": "2026-12-12 06:51:10",
+      "created_at": "2026-12-13 17:40:37"
+    },
+    {
+      "title_zh": "通用大模型之外",
+      "summary_zh": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027；机器人必须及时应对变化",
+      "category": {
+        "l1": "技术趋势",
+        "l2": "原厂"
+      },
+      "tags": [
+        "机器人",
+        "直觉",
+        "养成"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "pub_date": "2026-12-12 04:21:43",
+      "created_at": "2026-12-13 17:40:37"
+    },
+    {
+      "title_zh": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "summary_zh": "听懂，正在成为端侧智能的“第一瓶颈”；从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "家庭",
+        "智能",
+        "成为"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "pub_date": "2026-12-12 02:52:20",
+      "created_at": "2026-12-13 17:40:37"
+    }
+  ]
+}
