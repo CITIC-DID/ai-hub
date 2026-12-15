@@ -1,0 +1,63 @@
+{
+  "last_updated": "2026-12-16 00:02:09",
+  "total_count": 3,
+  "news": [
+    {
+      "title_zh": "2万+大学生涌入CANN开源社区搞开发",
+      "summary_zh": "2万+大学生涌入CANN开源社区搞开发；调库侠的尽头是手搓算子",
+      "category": {
+        "l1": "行业",
+        "l2": "开源"
+      },
+      "tags": [
+        "社区",
+        "开源",
+        "涌入"
+      ],
+      "importance_score": 5.8,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/517230.html",
+      "pub_date": "2026-12-14 08:29:25",
+      "created_at": "2026-12-16 00:02:09"
+    },
+    {
+      "title_zh": "00后占比过半",
+      "summary_zh": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力；12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "涌现",
+        "黑马",
+        "新面孔"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/517224.html",
+      "pub_date": "2026-12-14 07:38:20",
+      "created_at": "2026-12-16 00:02:09"
+    },
+    {
+      "title_zh": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+      "summary_zh": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027；“智效比”是模型落地的关键",
+      "category": {
+        "l1": "技术趋势",
+        "l2": "原厂"
+      },
+      "tags": [
+        "模型",
+        "考场",
+        "医疗"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/517194.html",
+      "pub_date": "2026-12-14 07:28:29",
+      "created_at": "2026-12-16 00:02:09"
+    }
+  ]
+}
