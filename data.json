@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-16 17:51:12",
-  "total_count": 409,
+  "last_updated": "2026-12-17 10:26:11",
+  "total_count": 412,
   "news": [
+    {
+      "title_zh": "李连杰，已经在用Seedance 2.6了！",
+      "summary_zh": "李连杰，已经在用Seedance 2.6了；用上了5年前的芯片",
+      "category": {
+        "l1": "技术趋势",
+        "l2": "原厂"
+      },
+      "tags": [
+        "Seedance",
+        "2.6",
+        "李连杰"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
+      "pub_date": "2026-12-16 10:43:47",
+      "created_at": "2026-12-17 10:26:11"
+    },
+    {
+      "title_zh": "花钱实测完谷歌Nano Banana 3拆图层",
+      "summary_zh": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打；早4个月的RabbitVis：能拆122层，还省一半钱",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "抱歉",
+        "谷歌",
+        "花钱"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/517585.html",
+      "pub_date": "2026-12-16 10:42:32",
+      "created_at": "2026-12-17 10:26:11"
+    },
+    {
+      "title_zh": "百曜科技亮出AI虚拟细胞“登月”计划",
+      "summary_zh": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA；AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "细胞",
+        "虚拟",
+        "预测"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/517538.html",
+      "pub_date": "2026-12-16 09:43:28",
+      "created_at": "2026-12-17 10:26:11"
+    },
     {
       "title_zh": "国产AI用代码重建了整个卢浮宫",
       "summary_zh": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型；商汤SenseNova 6.9 Flash",
