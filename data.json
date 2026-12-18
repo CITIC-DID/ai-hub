@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-17 10:26:11",
-  "total_count": 412,
+  "last_updated": "2026-12-18 09:30:05",
+  "total_count": 415,
   "news": [
+    {
+      "title_zh": "推理成本不到7分钱！36B国产具身模型刷新榜单",
+      "summary_zh": "推理成本不到7分钱；36B国产具身模型刷新榜单，现免费开放API",
+      "category": {
+        "l1": "技术趋势",
+        "l2": "开源"
+      },
+      "tags": [
+        "榜单",
+        "国产",
+        "刷新"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "pub_date": "2026-12-17 11:50:19",
+      "created_at": "2026-12-18 09:30:05"
+    },
+    {
+      "title_zh": "还在让AI当打字机？文明奇点照进现实",
+      "summary_zh": "文明奇点照进现实，你的AI也可以自主研究量子物理；24小时AI自主科研系统，完全开源",
+      "category": {
+        "l1": "行业",
+        "l2": "开源"
+      },
+      "tags": [
+        "自主",
+        "小时",
+        "系统"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/517821.html",
+      "pub_date": "2026-12-17 11:48:44",
+      "created_at": "2026-12-18 09:30:05"
+    },
+    {
+      "title_zh": "DeepSeek开源昇腾推理代码之后",
+      "summary_zh": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片；国产算力生态迎来新变量",
+      "category": {
+        "l1": "技术趋势",
+        "l2": "开源"
+      },
+      "tags": [
+        "国产",
+        "算力",
+        "芯片"
+      ],
+      "importance_score": 5.8,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "pub_date": "2026-12-17 10:54:26",
+      "created_at": "2026-12-18 09:30:05"
+    },
     {
       "title_zh": "李连杰，已经在用Seedance 2.6了！",
       "summary_zh": "李连杰，已经在用Seedance 2.6了；用上了5年前的芯片",
