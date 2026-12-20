@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-19 09:18:20",
-  "total_count": 418,
+  "last_updated": "2026-12-20 08:58:48",
+  "total_count": 421,
   "news": [
+    {
+      "title_zh": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "summary_zh": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈；想成为死前发财的游戏界梵高",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "退学",
+        "游戏",
+        "转码"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/518011.html",
+      "pub_date": "2026-12-19 15:59:08",
+      "created_at": "2026-12-20 08:58:48"
+    },
+    {
+      "title_zh": "6.3 Astra学会汽修了",
+      "summary_zh": "绷，GPT-6.3 Astra学会汽修了，听声就能修；没拍到的东西，也能被AI猜出来了",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "拍到",
+        "东西",
+        "GPT"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "pub_date": "2026-12-19 15:56:44",
+      "created_at": "2026-12-20 08:58:48"
+    },
+    {
+      "title_zh": "A社CEO也嘉豪",
+      "summary_zh": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元；A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "CEO",
+        "嘉豪",
+        "本可"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/517999.html",
+      "pub_date": "2026-12-19 07:39:59",
+      "created_at": "2026-12-20 08:58:48"
+    },
     {
       "title_zh": "创造奇迹！腾势Z量产电车纽北圈速第一",
       "summary_zh": "腾势Z量产电车纽北圈速第一；腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
