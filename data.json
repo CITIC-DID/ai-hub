@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-21 09:17:06",
-  "total_count": 424,
+  "last_updated": "2026-12-22 11:21:13",
+  "total_count": 427,
   "news": [
+    {
+      "title_zh": "元戎新一代Robotaxi启动示范运营",
+      "summary_zh": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场；近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "量产",
+        "运营",
+        "示范"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/518584.html",
+      "pub_date": "2026-12-22 01:43:14",
+      "created_at": "2026-12-22 11:21:12"
+    },
+    {
+      "title_zh": "魏牌混合固液超充电池上车",
+      "summary_zh": "魏牌混合固液超充电池上车，26.98万元起；座舱和辅助驾驶，各配一套VLA",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "新车",
+        "座舱",
+        "超充"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/518576.html",
+      "pub_date": "2026-12-22 01:33:20",
+      "created_at": "2026-12-22 11:21:12"
+    },
+    {
+      "title_zh": "Claude 5.6连发两弹！编程双超GPT",
+      "summary_zh": "Claude 5.6连发两弹；编程双超GPT-6.3 Astra，重夺基模王座",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "基模",
+        "连发",
+        "编程"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/518477.html",
+      "pub_date": "2026-12-22 00:34:48",
+      "created_at": "2026-12-22 11:21:13"
+    },
     {
       "title_zh": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
       "summary_zh": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027；模型与硬件的协同边界，正在被重新定义",
