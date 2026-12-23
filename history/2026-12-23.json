@@ -1,0 +1,63 @@
+{
+  "last_updated": "2026-12-23 10:21:18",
+  "total_count": 3,
+  "news": [
+    {
+      "title_zh": "奇点已至！刚刚",
+      "summary_zh": "刚刚，Claude Code之父发表长文：人类只剩想象力；“已经一年没手写代码了”",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "人类",
+        "手写",
+        "代码"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/518900.html",
+      "pub_date": "2026-12-23 00:07:51",
+      "created_at": "2026-12-23 10:21:18"
+    },
+    {
+      "title_zh": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+      "summary_zh": "马斯克再创历史；星舰两级火箭首次完整回收，均可直接复飞",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "火箭",
+        "目标",
+        "入轨"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/518892.html",
+      "pub_date": "2026-12-22 23:38:47",
+      "created_at": "2026-12-23 10:21:18"
+    },
+    {
+      "title_zh": "教授用Astra突袭博士生课题！伯克利数学系大瓜",
+      "summary_zh": "教授用Astra突袭博士生课题；伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "课题",
+        "突袭",
+        "组织"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/518871.html",
+      "pub_date": "2026-12-22 14:06:26",
+      "created_at": "2026-12-23 10:21:18"
+    }
+  ]
+}
