@@ -1,7 +1,64 @@
 {
-  "last_updated": "2026-12-24 10:39:30",
-  "total_count": 433,
+  "last_updated": "2026-12-25 10:35:32",
+  "total_count": 436,
   "news": [
+    {
+      "title_zh": "OpenAI曝光AI婚礼内幕！写中文情书",
+      "summary_zh": "OpenAI曝光AI婚礼内幕；写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "category": {
+        "l1": "技术趋势",
+        "l2": "原厂"
+      },
+      "tags": [
+        "婚礼",
+        "首席",
+        "科学家"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/519354.html",
+      "pub_date": "2026-12-25 01:13:15",
+      "created_at": "2026-12-25 10:35:32"
+    },
+    {
+      "title_zh": "芯、光、屏首次同步升级！海信E8T系列发布",
+      "summary_zh": "海信E8T系列发布，“十年最强影游旗舰”登场；12月23日，海信举办以“致敬电影&#038",
+      "category": {
+        "l1": "厂商",
+        "l2": "原厂"
+      },
+      "tags": [
+        "主题",
+        "电影",
+        "游戏"
+      ],
+      "importance_score": 5.8,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/519330.html",
+      "pub_date": "2026-12-24 10:35:52",
+      "created_at": "2026-12-25 10:35:32"
+    },
+    {
+      "title_zh": "全球第一！国产AI打破新药结构预测天花板",
+      "summary_zh": "国产AI打破新药结构预测天花板，首选成功率达82%；亮出中国版“AI联合科学家”",
+      "category": {
+        "l1": "行业",
+        "l2": "原厂"
+      },
+      "tags": [
+        "联合",
+        "中国",
+        "结构"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/519324.html",
+      "pub_date": "2026-12-24 09:46:28",
+      "created_at": "2026-12-25 10:35:32"
+    },
     {
       "title_zh": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
       "summary_zh": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来；从数据基座到统一训练，让具身模型更快跑起来",
