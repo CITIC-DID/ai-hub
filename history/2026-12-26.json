@@ -1,0 +1,63 @@
+{
+  "last_updated": "2026-12-26 10:20:59",
+  "total_count": 3,
+  "news": [
+    {
+      "title_zh": "腾讯云联合MiniMax完成20余项沙箱优化",
+      "summary_zh": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速；腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "category": {
+        "l1": "技术趋势",
+        "l2": "运营商"
+      },
+      "tags": [
+        "模型",
+        "提速",
+        "完成"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "pub_date": "2026-12-25 07:33:54",
+      "created_at": "2026-12-26 10:20:59"
+    },
+    {
+      "title_zh": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "summary_zh": "卡帕西遭Hermes主创怒怼；Anthropic被曝限制员工参与开放AI研究",
+      "category": {
+        "l1": "行业",
+        "l2": "开源"
+      },
+      "tags": [
+        "开放",
+        "员工",
+        "参与"
+      ],
+      "importance_score": 5.0,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "pub_date": "2026-12-25 07:27:55",
+      "created_at": "2026-12-26 10:20:59"
+    },
+    {
+      "title_zh": "谁也没想到",
+      "summary_zh": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了；脏数据清洗、网页开发一句话搞定",
+      "category": {
+        "l1": "政策",
+        "l2": "运营商"
+      },
+      "tags": [
+        "数据",
+        "网页",
+        "开发"
+      ],
+      "importance_score": 5.8,
+      "source": "量子位",
+      "region": "国内",
+      "url": "https://www.qbitai.com/2026/12/519467.html",
+      "pub_date": "2026-12-25 07:24:56",
+      "created_at": "2026-12-26 10:20:59"
+    }
+  ]
+}
